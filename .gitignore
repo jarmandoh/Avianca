@@ -1,0 +1,80 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+audit-*.log
+error-*.log
+application-*.log
+exceptions-*.log
+rejections-*.log
+
+# Uploads
+uploads/
+
+# Testing
+coverage/
+.nyc_output/
+jest_*
+*.lcov
+
+# Archivos de entorno
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Directorios de compilación y producción
+out/
+
+# Archivos de logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Caché y archivos temporales
+.cache/
+.tmp/
+.sass-cache/
+
+# Archivos de testing
+session/
+
+# Archivos de backup
+*.bak
+*.backup
+
+# Configuraciones específicas de Express
+config/local.js
+
+# Archivos generados por TypeScript
+*.tsbuildinfo
